@@ -1,4 +1,4 @@
-# Welcome to the runequest wiki!
+# Welcome to the Virtual RQ wiki!
 
 It's a VTT for Runequest play sessions. It's still your old table top game, only with less bookkeeping and page-flipping.
 
